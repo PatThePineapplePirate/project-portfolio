@@ -49,6 +49,7 @@ text
 text
 
 <p align="center"><a href="https://www.youtube.com/watch?v=ngvsAaQiqiA"><img src="/images/3d-printer/timelapseThumbnail.jpg" width="600" height="auto" alt="PrusaMk4 kit assembly timelapse"></a></p>
+<p align="center"> PrusaMk4 kit assembly timelapse.</p>
 <p align="center"><img alt="tower sketch overall" src="/images/3d-printer/Blueprint-Layout.jpg" height="500" width="auto"><img alt="completed tower" src="/images/3d-printer/Full-Stack-Lights-On.jpg" height="500" width="auto"></p>
 <p align="center"> Design sketches and the finished 3D printer tower.</p>
 <p align="center"><img alt="tower lower section" src="/images/3d-printer/Bottom-Layer-Printer.jpg" height="500" width="auto"><img alt="tower upper section" src="/images/3d-printer/Middle-Layer-Filament-and-Tools.jpg" height="500" width="auto"></p>
@@ -66,11 +67,11 @@ text
 
 text
 
-<p align="center"><img alt="flight-ready quadcopters" src="/images/fpv/First-and-Second-Complete.jpg" height="auto" width="600"></p>
+<p align="center"><img alt="flight-ready quadcopters" src="/images/FPV/First-and-Second-Complete.jpg" height="auto" width="600"></p>
 <p align="center"> My first (L) and second (R) 5" quadcopter builds, ready for flight.</p>
-<p align="center"><img alt="quadcopter repair" src="/images/fpv/Frame-Rebuild.jpg" height="auto" width="600"></p>
+<p align="center"><img alt="quadcopter repair" src="/images/FPV/Frame-Rebuild.jpg" height="auto" width="600"></p>
 <p align="center"> Reconstruction of the first quadcopter after a crash cracked the frame.</p>
-<p align="center"><img alt="fpv accessories" src="/images/fpv/FPV-Travel-Case-2.jpg" height="auto" width="600"></p>
+<p align="center"><img alt="fpv accessories" src="/images/FPV/FPV-Travel-Case-2.jpg" height="auto" width="600"></p>
 <p align="center"> FPV kit: batteries, goggles, radio transmitter.</p>
 
 <br>
