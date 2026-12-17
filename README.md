@@ -18,7 +18,7 @@ A selection of hands-on hardware projects I've designed and built alongside a 10
 ## <a name="weather"></a>Desktop Weather Station
 
 ### A Raspberry Pi Pico data acquisition project. 
-This project was an exploration into data acquisition. It also served as a way for me to learn about agentic coding be integrating Claude Code into VS code. I incorporating some weather sensors, buttons, and SD card interface to record and infer some data for later visualization. The buttons and screen allowed for things like setting the date and time, and rotating the metrics being logged for verification. 
+This project was an exploration into data acquisition. It also served as a way for me to learn about agentic coding by integrating Claude Code into VS code. I incorporated some weather sensors, buttons, and SD card interface to record and infer some data for later visualization in HomeAssistant or other software. The buttons and screen allowed for things like setting the date and time, and rotating the metrics being displayed for verification. 
 
 <p align="center"><img alt="schematic image" src="/images/weather-station/schematic.png" height="auto" width="600"></p>
 <p align="center"> A generated schematic for the weather station.</p>
