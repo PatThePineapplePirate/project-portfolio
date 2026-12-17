@@ -95,3 +95,51 @@ text
 
 <br>
 <br>
+
+## <a name="lora"></a>LoRa Mesh Nodes
+
+### Explorations with Meshtastic and MeshCore on LoRa 915 MHz
+text
+
+text
+
+text
+
+<p align="center"><img alt="cases" src="/images/lora/3dprinted-cases.png" height="auto" width="600"></p>
+<p align="center"> Some of the 3D printed cases for my devices.</p>
+<p align="center"><img alt="all nodes" src="/images/lora/lora-nodes.png" height="auto" width="600"></p>
+<p align="center"> Various LoRa devices and form factors. </p>
+
+<br>
+<br>
+
+## <a name="sdr"></a>Radio and SDR
+
+### RF spectrum monitoring using RTL-SDR and SDR++, incl. airband and ADS-B tracking
+text
+
+text
+
+text
+
+<p align="center"><img alt="rtl-sdr hardware" src="/images/sdr/dual-rtl-sdr.png" height="auto" width="600"></p>
+<p align="center"> A dual RTL-SDR enclosure and some antenna hardware.</p>
+<p align="center"><img alt="sdr++ monitoring" src="/images/sdr/sdrpp.png" height="auto" width="600"></p>
+<p align="center"> SDR++ running and monitoring the 70cm HAM band. </p>
+
+<br>
+<br>
+
+## <a name="picture-frame"></a>Digital Picture Frame
+
+### Giving an old laptop new life
+text
+
+text
+
+text
+
+<p align="center"><img alt="laptop conversion" src="/images/picture-frame/dell-laptop-disassembly.jpg" height="500" width="auto"><img alt="completed tower" src="/images/picture-frame/digital-frame-screen-mat-back.jpg.jpg" height="500" width="auto"></p>
+<p align="center"> Teardown of the old laptop and mounting the screen to a picture frame.</p>
+<p align="center"><img alt="tower lower section" src="/images/picture-frame/digital-frame-back.jpg" height="500" width="auto"><img alt="tower upper section" src="/images/picture-frame/digital-frame-front.jpg" height="500" width="auto"></p>
+<p align="center"> Final assembly and powering on the new digital picture frame.</p>
