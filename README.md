@@ -17,7 +17,7 @@ A selection of hands-on hardware projects I've designed and built alongside a 10
 
 ## <a name="weather"></a>Desktop Weather Station
 
-<!-- ### A Raspberry Pi Pico project -->
+### A Raspberry Pi Pico data acquisition project. 
 text
 
 text
@@ -25,11 +25,11 @@ text
 text
 
 <p align="center"><img alt="schematic image" src="/images/weather-station/schematic.png" height="auto" width="600"></p>
-<!-- <p align="center"> A Schematic for the weather station.</p> -->
+<p align="center"> A generated schematic for the weather station.</p>
 <p align="center"><img alt="complete weather station build" src="/images/weather-station/proto-off.png" height="auto" width="600"></p>
-<!-- <p align="center"> The finished build of the weather station.</p> -->
+<p align="center"> The finished prototype of the weather station.</p>
 <p align="center"><img alt="running and logging" src="/images/weather-station/proto-on.png" height="auto" width="600"></p>
-<!-- <p align="center"> The finished build of the weather station.</p> -->
+<p align="center"> The weather station online and logging data to the SD card.</p>
 
 <br>
 <br>
@@ -39,9 +39,9 @@ text
 <!-- <p align="center"> Design sketches for the 3D printer tower.</p> --> 
 
 
-## <a name="3d-printer"></a>3D Printer Station
+## <a name="3d-printer"></a>3D Printer Hub
 
-<!-- ### An all-inclusive 3D printing station -->
+### An all-inclusive 3D printing station.
 text
 
 text
@@ -59,7 +59,7 @@ text
 
 ## <a name="quad"></a>FPV Quadcopter
 
-<!-- ### Skill in building, tuning, flying, and repairing 5" FPV quadcopters -->
+### Building, tuning, flying, and repairing 5" FPV quadcopters.
 text
 
 text
@@ -68,11 +68,29 @@ text
 
 <p align="center"><img alt="flight-ready quadcopters" src="/images/fpv/First-and-Second-Complete.jpg" height="auto" width="600"></p>
 <p align="center"> My first (L) and second (R) 5" quadcopter builds, ready for flight.</p>
-<p align="center"><img alt="complete weather station build" src="/images/fpv/Frame-Rebuild.jpg" height="auto" width="600"></p>
+<p align="center"><img alt="quadcopter repair" src="/images/fpv/Frame-Rebuild.jpg" height="auto" width="600"></p>
 <p align="center"> Reconstruction of the first quadcopter after a crash cracked the frame.</p>
-<p align="center"><img alt="running and logging" src="/images/fpv/FPV-Travel-Case-2.jpg" height="auto" width="600"></p>
+<p align="center"><img alt="fpv accessories" src="/images/fpv/FPV-Travel-Case-2.jpg" height="auto" width="600"></p>
 <p align="center"> FPV kit: batteries, goggles, radio transmitter.</p>
 
 <br>
 <br>
 
+## <a name="mini-rack"></a>Homelab Mini Rack
+
+### A test platform for home automation.
+text
+
+text
+
+text
+
+<p align="center"><img alt="design and measurements" src="/images/mini-rack/1U Switch and Pi Holder.png" height="auto" width="600"></p>
+<p align="center"> The measurements and Onshape CAD design for the 1U 10" rack section. </p>
+<p align="center"><img alt="1U section complete" src="/images/mini-rack/iteration-and-final.png" height="auto" width="600"></p>
+<p align="center"> The finished print holding the Raspberry Pi and network switch, sitting on top of iterative prototypes.</p>
+<p align="center"><img alt="mini-rack" src="/images/mini-rack/minirack.png" height="auto" width="600"></p>
+<p align="center"> The powered-on 10" mini rack hosting HomeAssistant.</p>
+
+<br>
+<br>
