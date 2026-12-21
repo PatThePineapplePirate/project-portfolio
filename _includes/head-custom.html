@@ -1,0 +1,49 @@
+<!-- Click-to-zoom lightbox, no external dependencies -->
+<style>
+  section img { cursor: zoom-in; }
+
+  #zoom-dialog {
+    padding: 0;
+    border: none;
+    background: transparent;
+    overflow: visible;
+  }
+  #zoom-dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
+  #zoom-dialog img {
+    display: block;
+    max-width: 90vw;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    cursor: zoom-out;
+  }
+
+  /* Optional: a subtle fade/grow when opening. Delete these to make it instant. */
+  #zoom-dialog[open] { animation: zoom-pop 0.2s ease-out; }
+  @keyframes zoom-pop {
+    from { opacity: 0; transform: scale(0.95); }
+    to   { opacity: 1; transform: none; }
+  }
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // Build one reusable pop-up and add it to the page
+    var dialog = document.createElement('dialog');
+    dialog.id = 'zoom-dialog';
+    var big = document.createElement('img');
+    dialog.appendChild(big);
+    document.body.appendChild(dialog);
+
+    // Clicking any content image opens it in the pop-up
+    document.querySelectorAll('section img').forEach(function (img) {
+      img.addEventListener('click', function () {
+        big.src = img.currentSrc || img.src;
+        big.alt = img.alt;
+        dialog.showModal();
+      });
+    });
+
+    // Clicking anywhere (image or dark background) closes it; Esc works automatically
+    dialog.addEventListener('click', function () { dialog.close(); });
+  });
+</script>
