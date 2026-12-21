@@ -1,6 +1,6 @@
 <!-- Click-to-zoom lightbox, no external dependencies -->
 <style>
-  section img { cursor: zoom-in; }
+  section img:not(a img) { cursor: zoom-in; }
 
   #zoom-dialog {
     padding: 0;
@@ -35,7 +35,7 @@
     document.body.appendChild(dialog);
 
     // Clicking any content image opens it in the pop-up
-    document.querySelectorAll('section img').forEach(function (img) {
+    document.querySelectorAll('section img:not(a img)').forEach(function (img) {
       img.addEventListener('click', function () {
         big.src = img.currentSrc || img.src;
         big.alt = img.alt;
